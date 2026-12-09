@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    
+</head>
+<body>
+
+    <h1>TRCS Learning</h1>
+    
+
+    <form>
+
+        <label>ผู้ใช้งาน *</label><br>
+        <input type="text" placeholder="กรุณากรอกชื่อผู้ใช้" required>
+        <p>ชื่อผู้ใช้งานต้องเป็นตัวอักษรภาษาอังกฤษทั้งหมด (สามารถใส่เครื่องหมาย - และ _)</p>
+
+        <label>รหัสผ่าน / Password *</label>
+        <input type="password" placeholder="กรุณากรอกรหัสผ่าน" required>
+
+        <label>รหัสผ่านอีกครั้ง / Confirm Password *</label>
+        <input type="password" placeholder="กรุณากรอกรหัสผ่านอีกครั้ง" required>
+
+        <p>รหัสผ่านอย่างน้อย 8 ตัว (ประกอบด้วยตัวอักษรภาษาอังกฤษ และตัวเลขเท่านั้น)</p>
+
+        <hr>
+
+        <h3>คุณเป็นคนไทยหรือไม่? / Are you a Thai national? *</h3>
+
+        <input type="radio" name="national" value="yes" checked>
+        <label>ใช่</label>
+
+        <input type="radio" name="national" value="no">
+        <label>ไม่ใช่</label>
+
+        <br><br>
+
+        <label>เลขประจำตัวประชาชน *</label><br>
+        <input type="text" placeholder="กรุณากรอกหมายเลขบัตรประชาชน" required>
+
+        <br><br>
+
+        <label>คำนำหน้า *</label>
+        <select required>
+            <option value="">เลือกคำนำหน้า</option>
+            <option>นาย</option>
+            <option>นาง</option>
+            <option>นางสาว</option>
+        </select>
+
+        <label>ชื่อภาษาไทย *</label>
+        <input type="text" placeholder="กรุณากรอกชื่อภาษาไทย" required>
+
+        <label>นามสกุลภาษาไทย *</label>
+        <input type="text" placeholder="กรุณากรอกนามสกุล" required>
+
+        <br><br>
+
+        <label>ชื่อภาษาอังกฤษ *</label>
+        <input type="text" placeholder="กรุณากรอกชื่อภาษาอังกฤษ" required>
+
+        <label>ชื่อกลาง (ไม่บังคับ)</label>
+        <input type="text" placeholder="ไม่บังคับ">
+
+        <label>นามสกุลภาษาอังกฤษ *</label>
+        <input type="text" placeholder="กรุณากรอกนามสกุล" required>
+
+        <br><br>
+
+        <label>อีเมล *</label>
+        <input type="email" placeholder="กรุณากรอกอีเมล" required>
+
+        <label>เบอร์โทรศัพท์มือถือ *</label>
+        <input type="tel" placeholder="กรุณากรอกเบอร์โทรศัพท์มือถือ" required>
+
+        <br><br>
+
+        <label>วันเกิด *</label>
+        <input type="date" required>
+
+        <label>สัญชาติ *</label>
+        <select required>
+            <option value="ไทย">ไทย</option>
+            <option value="อื่นๆ">อื่นๆ</option>
+        </select>
+
+        <label>เพศ *</label>
+        <select required>
+            <option value="">เลือกเพศ</option>
+            <option>ชาย</option>
+            <option>หญิง</option>
+            <option>ไม่ระบุ</option>
+        </select>
+
+        <br><br>
+
+        <label>อาชีพ / สถานะการทำงานปัจจุบัน *</label><br>
+        <select required>
+            <option value="">เลือกอาชีพ</option>
+            <option>นักเรียน</option>
+            <option>นักศึกษา</option>
+            <option>ข้าราชการ</option>
+            <option>พนักงานบริษัท</option>
+            <option>ธุรกิจส่วนตัว</option>
+            <option>อาชีพอิสระ</option>
+            <option>ว่างงาน</option>
+            <option>อื่นๆ</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">ลงทะเบียน</button>
+
+        <p>เป็นสมาชิกอยู่แล้ว? <a href="#">เข้าสู่ระบบ</a></p>
+
+    </form>
+
+</body>
+</html>
